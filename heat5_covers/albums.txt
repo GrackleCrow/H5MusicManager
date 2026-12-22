@@ -1,0 +1,12 @@
+# Heat 5 Music Manager - album names of Heat 5's own songs (come with the program, nothing is downloaded): <cover name>|<album>
+heat5/Andrew Leahey - Keep The Car Running|Keep the Car Running
+heat5/AVOID - HEAT|The Burner
+heat5/AVOID - Song About James|The Burner
+heat5/Bradley Wik and the Charlatans - Let's Go Out Tonight|In My Youth, I'm Getting Old...
+heat5/Brett Wiscons - Late Bloomer|Late Bloomer
+heat5/Fire Fences - Again & Again|Again & Again
+heat5/Fire Fences - Pay Day|Pay Day
+heat5/Hey Monea - We're Gonna Be OK|We're Gonna Be OK
+heat5/Matthew Szlachetka - Earthquake|Earthquake
+heat5/Steve Everett - Long Year|Central Standards
+heat5/Steve Everett - Never Love You|Central Standards

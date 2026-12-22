@@ -1,0 +1,13 @@
+# built output and anything not original source (game audio, ported content, binaries)
+*.dll
+*.exe
+*.log
+*.ogg
+*.wav
+*.png
+*.gz
+*.zip
+build/
+obj/
+bin/
+__pycache__/
